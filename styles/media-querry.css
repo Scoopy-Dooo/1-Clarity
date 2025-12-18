@@ -1,0 +1,113 @@
+/* ! desktop first media querry */
+/* lg screens < 1200  px */
+@media screen and (max-width:1280px ){
+   nav .nav-link{
+    font-size: .8rem ;
+    margin-bottom:1rem ;
+   }
+nav .dropdown-toggle::after{
+  position: relative;
+  left: 90% !important;
+}
+
+}
+
+/* sm screens < 1200  px */
+@media screen and (max-width:1200px ){
+nav .dropdown-menu{
+    width: 100% !important;
+    height: 400px;
+    overflow: auto;
+    border-radius: 0% !important;
+    border: none !important;
+    box-shadow: none !important;
+
+}
+
+header .img-badge{
+    transform: scale(.7);
+}
+nav .dropdown-toggle{
+    width: 100% !important;
+     /* height: 400px; */
+    overflow: hidden;
+}
+
+    
+}
+
+/* md screens < 1024  px */
+@media screen and (max-width:1024px ){
+
+header .my-header{
+flex-direction: column !important;
+gap: 4rem !important;    
+}
+
+    .Contact .contact-choose{
+    border-bottom-left-radius:  var(--bs-border-radius-xl) !important;
+    border-top-right-radius:  0% !important;
+}
+    
+
+}
+
+
+/* sm screens < 768  px */
+@media screen and (max-width:768px ){
+
+
+    
+}
+
+
+/* xs screens <  640 px */
+@media screen and (max-width:640px ){
+    
+
+    
+}
+/* ! mobile first media querry */
+/* // X-Small devices (portrait phones, less than 576px) */
+/* // No media query for `xs` since this is the default in Bootstrap */
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+
+
+ }
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+
+ 
+
+ }
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 1024px) { 
+    
+}
+@media (min-width: 1200px) { 
+ nav .nav-link::before{
+    width: 0% !important;
+ }    
+ nav .sign-btn{
+    border: none !important;
+}
+
+}
+
+/*  X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1280px) { 
+ nav .nav-link::before{
+    width: 0% !important;
+ }
+header .container , .Services .container , nav .container , footer .container{
+max-width: 98% !important;
+}
+ }
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { 
+ }

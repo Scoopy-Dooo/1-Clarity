@@ -1,0 +1,451 @@
+/* ! html & my variables  */
+:root{
+--main-color : #c0450b;
+--main-subtle-color : #ffe2d5;
+--third-color : #514e50;  /* main text color*/
+--third-subtle-color : #989195;  /* main text color*/
+--fourth-color : #7C2D12;
+--main-light-color : #d26735;
+}
+::selection{
+  background-color: var(--main-subtle-color) !important;
+  color: var(--main-color) !important;
+}
+/* ! body */
+body{
+    font-family: "Inter", sans-serif;
+}
+/* ! my colors  */
+.bg-main{
+  background-color: var(--main-color) !important;
+}
+.bg-main-subtle{
+  background-color: var(--main-subtle-color) !important;
+}
+.border-main-light{
+  border-color: var(--main-light-color) !important;
+}
+.border-main-subtle{
+  border-color:  rgb(255, 226, 213 ) !important;
+}
+.bg-main-light{
+  background-color: var(--main-light-color) !important;
+}
+.text-main{
+  color: var(--main-color);
+}
+.text-third{
+  color: var(--third-color);
+}
+.text-third-subtle{
+  color: var(--third-subtle-color);
+}
+.border-third-subtle{
+
+  border-color: var(--third-subtle-color);
+}
+.my-shadow{
+  box-shadow: 0px 5px 10px var(--third-subtle-color);
+}
+.text-main-light{
+  color: var(--main-light-color);
+}
+.text-fourth{
+  color: var(--fourth-color) !important;
+}
+/* gradient background and color */
+.gradient-color{
+  background-clip: text;
+  color: transparent;
+}
+/*  ? to bottom right */
+.bg-main-gradient  {  
+  background-image : linear-gradient( to bottom right  , var(--main-light-color) , var(--main-color), var(--main-color) , var(--main-light-color) ) ;
+}
+/*  ? to right */
+.bg-right-gradient  {  
+  background-image : linear-gradient( to right ,#FB903B  ,  var(--main-color) 80% ,var(--fourth-color) 99%) ;
+}
+.bg-left2-gradient  {  
+  background-image : linear-gradient( to left ,#FB903B ,var(--main-color) 30%  ,var(--main-light-color)) ;
+}
+/*  ? to left */
+.bg-left-gradient  {  
+  background-image : linear-gradient( to left  , var(--main-light-color) ,  var(--main-color) ) ;
+}
+.bg-right--gradient  {  
+  background-image : linear-gradient( to right ,#FB903B  ,  var(--main-color)  ) ;
+}
+.bg-middle-gradient{
+  background-image : linear-gradient( to right ,var(--fourth-color) , var(--main-light-color) 25%,  var(--main-color) , var(--fourth-color) 80%  ) ;
+
+}
+/* ? my classes */
+
+
+.w-0{
+  width: 0 !important;
+}
+.w-fit{
+  width: fit-content;
+}
+.h-fit{
+  height: fit-content;
+}
+.h-0{
+  height: 0;
+}
+.fs-sm{
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.fs-xs{
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.fw-max{
+  font-weight: 900;
+}
+.my-hover-color,.my-hover-shadow , .trans-5{
+  transition:all ease .3s;
+}
+.my-hover-shadow:hover{
+  transform: translateY(-5px);
+box-shadow: 0px 10px 50px 10px   var(--main-subtle-color) ;
+outline: none;
+border: none;
+}
+.my-hover-shadow-2:hover{
+  transform: translateY(-6px);
+box-shadow: 0px 20px 20px 0px  var(--third-subtle-color) ;
+outline: none;
+border: none;
+}
+.my-reset{
+  border: none; 
+  outline: none;
+}
+.my-hover-color:hover{
+  color: var(--main-color);
+  background-color: transparent;
+  outline-color: var(--main-color);
+  border-color: var(--main-color);
+}
+/* ! navbar styling */
+nav .nav-link.active {
+  color: var(--main-light-color) !important; 
+}
+nav .header-btn-1:hover{
+  box-shadow: 0 5px 5px 2px var(--main-subtle-color);
+}
+.dropdown-menu {
+  width: 1150px !important;
+  left: -200% !important;
+}
+.my-dropdown-items:hover{
+  background-color: #ffe2d589;
+}
+.my-dropdown-items:hover p.w-fit{
+  transform: scale(1.15)-light
+}
+/* ? underline transition */
+nav .nav-link {
+  display: block;
+  position: relative;
+  padding: 0.2em 0;
+  overflow: hidden;
+}
+nav .nav-link:hover{
+  color: var(--main-color);
+} 
+/* Fade in */
+nav .nav-link::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.1em;
+  background-color: var(--main-color);
+  opacity: 0;
+  transition: opacity 300ms, transform 300ms;
+  transform: translate3d(-100%, 0, 0);
+} 
+   
+  .nav-link.focus::before ,
+  .nav-link.active::before    {
+    transform: translate3d(0, 0, 0) !important;
+    opacity :1 !important;
+}
+.dropdown-toggle::after{
+  position: relative;
+  left: 0 !important;
+}
+nav .navbar-toggler:focus{
+  box-shadow: none;
+}
+/* !header styling */
+header{
+  background-image: linear-gradient( to right bottom, var(--main-subtle-color) , transparent , transparent,var(--main-subtle-color)  );
+}
+.header-btn-2{
+  outline: 1px solid var(--third-subtle-color);
+}
+.header-mobile{
+  background:linear-gradient( to bottom right  , var(--main-color),var(--main-light-color) 33% ) ;
+  transform: translate( -30%, 10%);
+}
+.header-code{
+  transform: translate(30%, -10%);
+}
+.header-image-layer{
+  transform: rotate(2deg);
+  background-color: #e8b7a0;
+}
+.section-header h2{
+  background: linear-gradient(to right);
+}
+
+
+/* !services styling */
+.Services .card {
+  outline: 1px solid #9993 !important;
+}
+.Services .card:hover .fa-arrow-right{
+margin-inline-start: 10px !important;
+}
+.Services .card:hover .card-icon{
+transform: scale(1.1);
+}
+
+/* ! Technology styling */
+.Technologies .nav-link{
+  border-collapse:collapse ;
+}
+.Technologies .nav-link:hover , .Technologies .nav-link:focus ,.Technologies .nav-link:active {
+  color: var(--main-color) !important;
+border-bottom: 2px solid var(--main-light-color) !important;
+
+}
+
+/* card gradient backgrounds */
+
+.gradient-blue{
+  background-image: linear-gradient(to bottom right , #EEF6FF,#DCEBFF);
+}
+.bg-dark-blue{
+  background-color: #4F39F6;
+}
+.gradient-dark{
+  background-image: linear-gradient(to bottom right , #F8F9FB, #F3F4F6);
+}
+.gradient-green{
+  background-image: linear-gradient(to bottom right , #EFFDF3,#DCFCE7);
+}
+.bg-green{
+  background-color: #00C950;
+}
+
+.gradient-main{
+  background-image: linear-gradient(to bottom right , #FFF6EC,#FFEED6);
+}
+.gradient-sky{
+  background-image: linear-gradient(to bottom right , #EBFEFF,#D0FAFE);
+}
+.text-sky{
+  color: #007b94;
+}
+.bg-sky{
+  background-color: #00B8DB;
+}
+.bg-sky-subtle{
+  background-color: #c6f5ff;
+}
+.gradient-purple{
+  background-image: linear-gradient(to bottom right , #F9F4FF,#F3E9FF);
+}
+.bg-purple{
+  background-color: #AD46FF;
+}
+.bg-purple-subtle{
+  background-color: #f0ddff;
+}
+.text-purple{
+  color: #AD46FF;
+}
+.bg-main-2{
+  background-color: #FF6900 !important;
+}
+.gradient-grey{
+  background-image: linear-gradient(to bottom right , #F9FAFB,#F3F5F7);
+}
+.bg-grey{
+  background-color: #364153;
+}
+.bg-grey-subtle{
+  background-color: #d4d4d4;
+}
+.text-grey{
+  color: #364153;
+}
+.gradient-yellow{
+  background-image: linear-gradient(to bottom right , #FEFCE6,#FEF9C4);
+}
+.bg-yellow{
+  background-color: #D08700;
+}
+.bg-yellow-subtle{
+  background-color: #ffedca;
+}
+.text-yellow{
+  color: #D08700;
+}
+.gradient-red{
+  background-image: linear-gradient(to bottom right , #FFFDFD,#FEE2E2);
+}
+.bg-red{
+  background-color: #E7000B ;
+}
+.text-red{
+  color: #E7000B ;
+}
+.bg-red-subtle{
+  background-color: #ffd0d2 ;
+}
+.gradient-dark-green{
+  background-image: linear-gradient(to bottom right , #EFFDFA,#CCFBF1);
+}
+.bg-dark-green{
+  background-color: #009689;
+}
+.bg-dark-green-subtle{
+  background-color: #cbefec;
+}
+.text-dark-green{
+  color: #009689;
+}
+/* !Testimonials styling */
+.Testimonials{
+  background-image: linear-gradient( to bottom right , #F9FAFB , #FFF7EE);
+}
+.Testimonials .carousel-item:hover .card{
+  background-image: linear-gradient( to bottom right , #FEF7F4 , #FCF6F4);
+}
+.Testimonials .carousel-indicators button{
+border-radius: 50% !important;
+padding-block:  3px ;
+padding-inline: 4px ;
+transition: all .3s !important; 
+}
+.carousel-indicators button:hover  {
+  width: 2rem !important;
+}
+.carousel-item .my-devider{
+  height: 2px;
+  background: radial-gradient( var(--third-subtle-color ) ,  transparent 70%);
+  opacity: 0.3;
+}
+.carousel-item .img-thumbnail{
+  border-color: var(--main-subtle-color);
+  
+}
+.carousel-item{
+  transition: .2s;
+}
+.carousel-item figure{
+  transform: scale(1.3);
+}
+.carousel-item .badge{
+  transform: scale(.7) translate(25%);
+  border: white 2px solid !important;
+}
+
+/* ! FAQ styling */
+
+ .accordion-button::after {
+  padding: 1rem ;
+  background-color: var(--main-subtle-color);
+  border-radius: 50%;
+  color: var(--main-color);
+    background-image: url(../images/accordion-btn-background.svg) !important;
+  background-position:center ;
+  }
+  .accordion-item{
+    border: 1px solid #9993 !important;
+  }
+.accordion-button{
+  box-shadow: none !important;
+  border-collapse: collapse;
+}
+ .accordion-item button:hover {
+background-color: #F9FAFB !important;
+box-shadow: none;
+}
+.accordion-item:hover{
+  border-color: var(--main-subtle-color);
+}
+
+/*  ! contact styling */
+.Contact{
+  background-image: linear-gradient( to bottom right , #FDEEE9 , #FFFFFF , #FAEFEA);
+}
+.Contact .section-header h2 span{
+  line-height: 3rem !important;
+}
+.Contact .contact-content{
+  box-shadow: -10px 10px 30px 1px var(--third-subtle-color);
+}
+.Contact .why-main{
+border-bottom:  #ffe2d565 1px solid;
+
+}
+.Contact form button:hover .fa-solid{
+  padding-inline-start: 1rem !important;
+} 
+.scale{
+animation: scale-up 3s ease-in 1s infinite   !important;
+}
+@keyframes scale-up {
+  from{transform: scale(0) !important; }
+  to{transform: scale(2) !important; }
+}
+.Contact .modal-close:hover {
+  color: white;
+  outline: var(--main-light-color) 5px solid;
+}
+
+.Contact .modal-close{
+  outline: var(--main-light-color) 2px solid;
+}
+
+.form-select-indicator{
+  /* background : url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='none' stroke='#{$form-select-indicator-color}' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/></svg>"); */
+background: none;
+}
+.form-check .form-check-input:checked{
+  background-color: var(--main-light-color)!important;
+
+}
+.form-control:focus{
+  box-shadow: var(--main-subtle-color) 0 0 2px 5px !important;
+  border: var(--main-color) 1px solid !important;
+}
+.Contact form .budget-input:not(:checked) + .budget-label {
+  background-color: white!important;
+  /* outline: var(--main-color) 2px solid; */
+} 
+.Contact form .budget-input:checked + .budget-label {
+  background-color: #ffe2d553 !important;
+  color :var(--main-light-color)  !important;
+  outline: var(--main-color) 2px solid;
+} 
+.Contact textarea{
+ resize: none;
+}
+
+
+/* ! footer styling */
+footer .footer-link span:hover{
+  background-color: var(--main-color) !important;
+  color: white;
+} 
